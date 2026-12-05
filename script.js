@@ -4,12 +4,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const menuOverlay = document.getElementById('menuOverlay');
   const menuText = document.getElementById('menuText');
   const menuIcon = document.getElementById('menuIcon');
+  const menuListItems = document.querySelectorAll('.menu-items li');
   const menuLinks = document.querySelectorAll('.menu-link');
   const previewImages = document.querySelectorAll('.menu-preview-img');
 
-  // Assign stagger index to each link for cascading CSS transitions
-  menuLinks.forEach((link, index) => {
-    link.style.setProperty('--stagger', index);
+  // Assign stagger index to each <li> for cascading CSS transitions
+  menuListItems.forEach((item, index) => {
+    item.style.setProperty('--stagger', index);
   });
 
   function triggerHaptic(ms = 12) {
@@ -137,12 +138,12 @@ document.addEventListener('DOMContentLoaded', () => {
       currentY = lerp(currentY, targetY, 0.12);
 
       // Keep tilt gentler on narrow mobile screens
-      const isMobile = window.innerWidth < 768;
+      const isMobile = window.innerWidth <= 640;
       const intensity = isMobile ? 5 : 9;
 
       const rotateY = currentX * intensity;
       const rotateX = -currentY * intensity;
-      const baseTilt = isMobile ? 0 : -1.5;
+      const baseTilt = isMobile ? -2 : -3;
 
       heroCard.style.transform = `translate(-50%, -50%) perspective(900px) rotateX(${rotateX.toFixed(
         2
@@ -190,9 +191,9 @@ document.addEventListener('DOMContentLoaded', () => {
     homeView.addEventListener('touchend', resetTilt);
   }
 
-  // 4. SCROLL-REVEAL OBSERVER FOR CARDS, SECTIONS & CERTIFICATES
+  // 4. SCROLL-REVEAL OBSERVER FOR CARDS & SECTIONS
   const revealTargets = document.querySelectorAll(
-    '.reveal-on-scroll, .cert-card, .project-card, section'
+    '.reveal-on-scroll, .cert-item, .project-card, .seminar-card'
   );
 
   if ('IntersectionObserver' in window && revealTargets.length > 0) {
@@ -218,7 +219,7 @@ document.addEventListener('DOMContentLoaded', () => {
     resizeTimer = setTimeout(() => {
       if (heroCard) heroCard.style.transform = '';
       if (
-        window.innerWidth >= 1024 &&
+        window.innerWidth > 992 &&
         menuOverlay &&
         menuOverlay.classList.contains('is-active')
       ) {
@@ -259,7 +260,7 @@ function openCertModal(certId) {
   if (modal && modalContainer && sourceCertificate) {
     modalContainer.innerHTML = sourceCertificate.outerHTML;
     modal.classList.add('is-open');
-    document.body.style.overflow = 'hidden'; // Prevent background scroll on mobile
+    document.body.style.overflow = 'hidden';
   }
 }
 
