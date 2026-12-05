@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificates — MELODY CASIPLE.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons for UI detail -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- FIXED HEADER NAVIGATION -->
+  <header>
+    <a href="index.html" class="logo">MELODY.</a>
+    <button class="menu-toggle" id="menuBtn">
+      <span id="menuText">MENU</span> <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </button>
+  </header>
+
+  <nav class="fullscreen-menu" id="menuOverlay">
+    <div class="menu-preview-container">
+
+      <div id="prev-home" class="menu-preview-img">
+        <img src="images/profile.jpeg" alt="Home preview">
+      </div>
+
+      <div id="prev-about" class="menu-preview-img">
+        <img src="images/a1.jpeg" alt="About Melody preview">
+      </div>
+
+      <div id="prev-seminar" class="menu-preview-img">
+        <img src="images/seminar.jpg" alt="Seminar and educational tour preview">
+      </div>
+
+      <div id="prev-projects" class="menu-preview-img">
+        <img src="images/p4.png" alt="Projects preview">
+      </div>
+
+      <div id="prev-certificates" class="menu-preview-img">
+        <img src="images/c3.jpg" alt="Certificates preview">
+      </div>
+
+      <div id="prev-contact" class="menu-preview-img">
+        <img src="images/contactB.jpeg" alt="Contact preview">
+      </div>
+
+    </div>
+
+    <ul class="menu-items">
+      <li><a href="index.html" class="menu-link" data-preview="prev-home">home</a></li>
+      <li><a href="about.html" class="menu-link" data-preview="prev-about">about</a></li>
+      <li><a href="seminar-tour.html" class="menu-link" data-preview="prev-seminar">seminar / tour</a></li>
+      <li><a href="projects.html" class="menu-link" data-preview="prev-projects">projects</a></li>
+      <li><a href="certificates.html" class="menu-link is-current" data-preview="prev-certificates">certificates</a></li>
+      <li><a href="contact.html" class="menu-link" data-preview="prev-contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="certificates-view" class="view-section is-active">
+      <h2 class="section-title">certificates</h2>
+      <div class="cert-grid">
+
+
+        <div class="cert-item" onclick="openCertModal('cert5')">
+          <img
+            src="images/c6.png"
+            alt="Certificate of Participation - Industrial Networking Essentials - CASIPLE, MELODY C."
+            id="cert5-img"
+          >
+          <div class="cert-caption">
+            <span>Industrial Networking Essentials</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+        <div class="cert-item" onclick="openCertModal('cert5')">
+          <img
+            src="images/c7.png"
+            alt="Certificate of Participation - Network Technician Career Path - CASIPLE, MELODY C."
+            id="cert5-img"
+          >
+          <div class="cert-caption">
+            <span>Network Technician Career Path</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+        <div class="cert-item" onclick="openCertModal('cert5')">
+          <img
+            src="images/c8.png"
+            alt="Certificate of Participation - Networking Basics - CASIPLE, MELODY C."
+            id="cert5-img"
+          >
+          <div class="cert-caption">
+            <span>Networking Basics</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+
+       <div class="cert-item" onclick="openCertModal('cert1')">
+          <img
+            src="images/c1.jpeg"
+            alt="Machine Learning and AI Workshop Certificate"
+            id="cert1-img"
+          >
+          <div class="cert-caption">
+            <span>Machine Learning & AI Workshop</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+        
+        <div class="cert-item" onclick="openCertModal('cert2')">
+          <img
+            src="images/c2.jpeg"
+            alt="Web Systems Certification"
+            id="cert2-img"
+          >
+          <div class="cert-caption">
+            <span>Web Systems Certification</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+
+        
+        <div class="cert-item" onclick="openCertModal('cert3')">
+          <img
+            src="images/c3.jpg"
+            alt="Certificate of Participation - Figma Designing and UX/UI Interface - CASIPLE, MELODY C."
+            id="cert3-img"
+          >
+          <div class="cert-caption">
+            <span>Figma Designing and UX/UI Interface</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+
+   
+        <div class="cert-item" onclick="openCertModal('cert4')">
+          <img
+            src="images/c4.jpeg"
+            alt="Certificate of Participation & Completion - Company Visits & Educational Tour - CASIPLE, MELODY C."
+            id="cert4-img"
+          >
+          <div class="cert-caption">
+            <span>Company Visits & Educational Tour</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+
+       
+        <div class="cert-item" onclick="openCertModal('cert5')">
+          <img
+            src="images/c5.jpeg"
+            alt="Certificate of Participation - AI-Augmented Development: How Developers Actually Work in 2026 - CASIPLE, MELODY C."
+            id="cert5-img"
+          >
+          <div class="cert-caption">
+            <span>AI-Augmented Development: How Developers Actually Work in 2026</span>
+            <i class="fa-solid fa-expand" style="color: var(--accent-violet);"></i>
+          </div>
+        </div>
+        
+
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL OVERLAY FOR CERTIFICATES -->
+  <div class="modal-overlay" id="certModal" onclick="closeCertModal()">
+    <button class="modal-close" onclick="closeCertModal()">×</button>
+    <div class="modal-content-wrapper" onclick="event.stopPropagation()">
+      <div id="modalContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

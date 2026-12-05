@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — MELODY CASIPLE.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons for UI detail -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- FIXED HEADER NAVIGATION -->
+
+  <!-- FULLSCREEN OVERLAY MENU -->
+  <nav class="fullscreen-menu" id="menuOverlay">
+    <div class="menu-preview-container">
+
+      <div id="prev-home" class="menu-preview-img">
+        <img src="images/profile.jpeg" alt="Home preview">
+      </div>
+
+      <div id="prev-about" class="menu-preview-img">
+        <img src="images/a1.jpeg" alt="About Melody preview">
+      </div>
+
+      <div id="prev-seminar" class="menu-preview-img">
+        <img src="images/seminar.jpg" alt="Seminar and educational tour preview">
+      </div>
+
+      <div id="prev-projects" class="menu-preview-img">
+        <img src="images/p4.png" alt="Projects preview">
+      </div>
+
+      <div id="prev-certificates" class="menu-preview-img">
+        <img src="images/c3.jpg" alt="Certificates preview">
+      </div>
+
+      <div id="prev-contact" class="menu-preview-img">
+        <img src="images/contactB.jpeg" alt="Contact preview">
+      </div>
+
+    </div>
+    <ul class="menu-items">
+      <li><a href="index.html" class="menu-link" data-preview="prev-home">home</a></li>
+      <li><a href="about.html" class="menu-link is-current" data-preview="prev-about">about</a></li>
+      <li><a href="seminar-tour.html" class="menu-link" data-preview="prev-seminar">seminar / tour</a></li>
+      <li><a href="projects.html" class="menu-link" data-preview="prev-projects">projects</a></li>
+      <li><a href="certificates.html" class="menu-link" data-preview="prev-certificates">certificates</a></li>
+      <li><a href="contact.html" class="menu-link" data-preview="prev-contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <a href="index.html" class="logo">MELODY.</a>
+    <button class="menu-toggle" id="menuBtn">
+      <span id="menuText">MENU</span>
+      <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </button>
+  </header>
+
+  <main>
+    <section id="about-view" class="view-section is-active">
+      <h2 class="section-title">&nbsp; about</h2>
+
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <!-- Replace this file with your own picture -->
+          <img src="images/a1.jpeg" alt="Melody Casiple">
+        </div>
+
+        <div class="about-text-content">
+          <p class="highlight-text">
+            "Hi, I'm Melody, a 4th Year BS Information Technology student at West Visayas State University – Lambunao Campus."
+          </p>
+
+          <p>I have a passion for design and enjoy creating clean, visually appealing, and user-friendly digital experiences. I love exploring colors, typography, layouts, and visual elements to turn simple ideas into creative and meaningful designs.</p>
+
+          <p>My interests include UI/UX design, web development, and machine learning applications. I pay attention to details, colors, layouts, and overall user experience to make every design both functional and visually engaging.</p>
+
+          <div class="skills-pills">
+            <span class="pill">UI/UX Design</span>
+            <span class="pill">Web Design &amp; Development</span>
+            <span class="pill">Visual &amp; Layout Design</span>
+            <span class="pill">Website Interface Design</span>
+            <span class="pill">Creative Design</span>
+            <span class="pill">User-Centered Design</span>
+            <span class="pill">Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

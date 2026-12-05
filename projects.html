@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — MELODY CASIPLE.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- FIXED HEADER NAVIGATION -->
+  <header>
+    <a href="index.html" class="logo">MELODY.</a>
+    <button class="menu-toggle" id="menuBtn">
+      <span id="menuText">MENU</span>
+      <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </button>
+  </header>
+
+  <nav class="fullscreen-menu" id="menuOverlay">
+    <div class="menu-preview-container">
+
+      <div id="prev-home" class="menu-preview-img">
+        <img src="images/profile.jpeg" alt="Home preview">
+      </div>
+
+      <div id="prev-about" class="menu-preview-img">
+        <img src="images/a1.jpeg" alt="About Melody preview">
+      </div>
+
+      <div id="prev-seminar" class="menu-preview-img">
+        <img src="images/seminar.jpg" alt="Seminar and educational tour preview">
+      </div>
+
+      <div id="prev-projects" class="menu-preview-img">
+        <img src="images/p4.png" alt="Projects preview">
+      </div>
+
+      <div id="prev-certificates" class="menu-preview-img">
+        <img src="images/c3.jpg" alt="Certificates preview">
+      </div>
+
+      <div id="prev-contact" class="menu-preview-img">
+        <img src="images/contactB.jpeg" alt="Contact preview">
+      </div>
+
+    </div>
+
+    <ul class="menu-items">
+      <li><a href="index.html" class="menu-link" data-preview="prev-home">home</a></li>
+      <li><a href="about.html" class="menu-link" data-preview="prev-about">about</a></li>
+      <li><a href="seminar-tour.html" class="menu-link" data-preview="prev-seminar">seminar / tour</a></li>
+      <li><a href="projects.html" class="menu-link is-current" data-preview="prev-projects">projects</a></li>
+      <li><a href="certificates.html" class="menu-link" data-preview="prev-certificates">certificates</a></li>
+      <li><a href="contact.html" class="menu-link" data-preview="prev-contact">contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- PROJECTS SECTION -->
+  <main>
+    <section id="projects-view" class="view-section is-active">
+
+      <div class="projects-header">
+        <h2 class="section-title">projects</h2>
+        <p class="projects-subtitle">Selected web systems, academic builds, and creative interfaces.</p>
+      </div>
+
+      <div class="projects-container">
+
+        <!-- PROJECT 01 -->
+        <a href="https://subdifix.site.je"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-card project-link-card">
+
+          <div class="project-image-box">
+            <span class="project-badge">01 · Live System</span>
+            <img src="images/p1.png"
+                 alt="SubdiFix Home Repair Service Management System"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>SubdiFix</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                Local home repair service management system built for residential subdivisions to streamline maintenance requests, scheduling, and resident service tracking.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>Web System</span>
+              <span>Management</span>
+              <span>Live</span>
+            </div>
+          </div>
+
+        </a>
+
+        <!-- PROJECT 02 -->
+        <a href="https://melody-killua.netlify.app/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-card project-link-card">
+
+          <div class="project-image-box">
+            <span class="project-badge">02 · Tribute Site</span>
+            <img src="images/p3.png"
+                 alt="Killua Zoldyck Character Showcase"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>Favorite Character</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                A minimalist single-page tribute dedicated to Killua Zoldyck from <em>Hunter × Hunter</em>, featuring character biography, themed palette, and my very first web build.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>First Build</span>
+            </div>
+          </div>
+
+        </a>
+
+        <!-- PROJECT 03 -->
+        <a href="https://mee23.netlify.app"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-card project-link-card">
+
+          <div class="project-image-box">
+            <span class="project-badge">03 · Portfolio</span>
+            <img src="images/p2.png"
+                 alt="Melody Personal Portfolio"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>Melody</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                Personal portfolio website presenting my background, academic journey, featured works, and certificates through a dark editorial interface.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>UI/UX</span>
+              <span>Portfolio</span>
+              <span>Responsive</span>
+            </div>
+          </div>
+
+        </a>
+
+        <!-- PROJECT 04 -->
+        <div class="project-card project-link-card project-preview-trigger"
+             role="button"
+             tabindex="0"
+             data-img="images/p6.png"
+             data-title="Maizely / Corn Leaf Disease Surveillance"
+             data-desc="Machine Learning-Based Geospatial Framework for Corn Leaf Disease Surveillance and Risk Mapping. Integrates deep learning models to detect corn leaf diseases and visualize geospatial risk.">
+
+          <div class="project-image-box">
+            <span class="project-badge">04 · AI & GIS</span>
+            <img src="images/p6.png"
+                 alt="Maizely Corn Leaf Disease Surveillance System"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>Maizely — Corn Leaf Disease Surveillance</span>
+                <i class="fa-solid fa-expand" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                Machine learning-based geospatial framework integrating deep learning models to detect corn leaf diseases and generate real-time risk maps.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>Machine Learning</span>
+              <span>Geospatial</span>
+              <span>Capstone</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PROJECT 05 -->
+        <div class="project-card project-link-card project-preview-trigger"
+             role="button"
+             tabindex="0"
+             data-img="images/p4.png"
+             data-title="West Visayas State University – Lambunao Campus"
+             data-desc="A single-page institutional showcase highlighting WVSU Lambunao Campus's vision, accessible education mission, research initiatives, and core values of integrity, excellence, and innovation.">
+
+          <div class="project-image-box">
+            <span class="project-badge">05 · Institutional</span>
+            <img src="images/p4.png"
+                 alt="West Visayas State University Lambunao Campus Website"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>WVSU – Lambunao Campus</span>
+                <i class="fa-solid fa-expand" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                Single-page institutional showcase highlighting the university’s vision, mission, research culture, and core academic values for students and faculty.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Web Design</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- PROJECT 06 -->
+        <div class="project-card project-link-card project-preview-trigger"
+             role="button"
+             tabindex="0"
+             data-img="images/p5.png"
+             data-title="Weather App"
+             data-desc="A responsive front-end weather interface crafted with HTML and CSS, focusing on clean visual hierarchy and cross-device layout adaptability.">
+
+          <div class="project-image-box">
+            <span class="project-badge">06 · UI Concept</span>
+            <img src="images/p5.png"
+                 alt="Simple Responsive Weather App"
+                 loading="lazy">
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3 class="project-title">
+                <span>Weather App</span>
+                <i class="fa-solid fa-expand" aria-hidden="true"></i>
+              </h3>
+              <p class="project-desc">
+                Responsive front-end weather interface built with HTML and CSS, emphasizing clean visual hierarchy and smooth layout adaptability across devices.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive UI</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- QUICK PREVIEW MODAL FOR SHOWCASE-ONLY PROJECTS -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <button class="modal-close" id="projectModalClose" aria-label="Close project preview">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="modal-content-wrapper project-modal-box">
+      <img id="projectModalImg" src="" alt="">
+      <div class="project-modal-caption">
+        <h3 id="projectModalTitle"></h3>
+        <p id="projectModalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    (function () {
+      const modal = document.getElementById('projectModal');
+      const modalImg = document.getElementById('projectModalImg');
+      const modalTitle = document.getElementById('projectModalTitle');
+      const modalDesc = document.getElementById('projectModalDesc');
+      const closeBtn = document.getElementById('projectModalClose');
+
+      function openPreview(card) {
+        modalImg.src = card.dataset.img;
+        modalImg.alt = card.dataset.title;
+        modalTitle.textContent = card.dataset.title;
+        modalDesc.textContent = card.dataset.desc;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closePreview() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.project-preview-trigger').forEach(function (card) {
+        card.addEventListener('click', function () { openPreview(card); });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openPreview(card);
+          }
+        });
+      });
+
+      closeBtn.addEventListener('click', closePreview);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closePreview();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closePreview();
+      });
+    })();
+  </script>
+
+</body>
+</html>

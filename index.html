@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MELODY CASIPLE. — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons for UI detail -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- FIXED HEADER NAVIGATION -->
+  <header>
+    <a href="index.html" class="logo">MELODY.</a>
+    <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="menuOverlay">
+      <span id="menuText">MENU</span> <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </button>
+  </header>
+
+  <!-- FULLSCREEN OVERLAY MENU -->
+  <nav class="fullscreen-menu" id="menuOverlay">
+    <div class="menu-preview-container">
+
+      <div id="prev-home" class="menu-preview-img">
+        <img src="images/profile.jpeg" alt="Home preview">
+      </div>
+
+      <div id="prev-about" class="menu-preview-img">
+        <img src="images/a1.jpeg" alt="About Melody preview">
+      </div>
+
+      <div id="prev-seminar" class="menu-preview-img">
+        <img src="images/seminar.jpg" alt="Seminar and educational tour preview">
+      </div>
+
+      <div id="prev-projects" class="menu-preview-img">
+        <img src="images/p4.png" alt="Projects preview">
+      </div>
+
+      <div id="prev-certificates" class="menu-preview-img">
+        <img src="images/c3.jpg" alt="Certificates preview">
+      </div>
+
+      <div id="prev-contact" class="menu-preview-img">
+        <img src="images/contactB.jpeg" alt="Contact preview">
+      </div>
+
+    </div>
+
+    <ul class="menu-items">
+      <li><a href="index.html" class="menu-link is-current" data-preview="prev-home">home</a></li>
+      <li><a href="about.html" class="menu-link" data-preview="prev-about">about</a></li>
+      <li><a href="seminar-tour.html" class="menu-link" data-preview="prev-seminar">seminar / tour</a></li>
+      <li><a href="projects.html" class="menu-link" data-preview="prev-projects">projects</a></li>
+      <li><a href="certificates.html" class="menu-link" data-preview="prev-certificates">certificates</a></li>
+      <li><a href="contact.html" class="menu-link" data-preview="prev-contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="home-view" class="view-section is-active">
+      <!-- AMBIENT VIOLET GLOW -->
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+
+      <!-- CENTER ROTATED CARD FRAME WITH WATERMARK -->
+      <div class="hero-bg-container" id="heroCard">
+        <img src="images/profile.jpeg" alt="Melody Casiple Portfolio Image" class="hero-center-image">
+      </div>
+
+      <!-- MAIN STAGGERED TYPOGRAPHY -->
+      <div class="hero-title-wrapper">
+        <h1 class="hero-title">
+          <span class="title-first">melody</span>
+          <span class="title-last">casiple</span>
+        </h1>
+      </div>
+
+      <!-- BOTTOM FOOTER DETAILS -->
+      <div class="hero-footer-info">
+        <div class="hero-subtag">
+          <span class="status-dot"></span> 4TH YEAR BS INFORMATION TECHNOLOGY • WVSU-LC
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/Lods0230" target="_blank" rel="noopener noreferrer">GITHUB</a>
+          <a href="https://www.linkedin.com/in/melody-casiple-97004a445" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+          <a href="https://www.facebook.com/melody.casiple.3" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
