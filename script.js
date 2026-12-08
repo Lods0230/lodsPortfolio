@@ -1,3 +1,4 @@
+
 document.addEventListener('DOMContentLoaded', () => {
   // 1. FULLSCREEN NAVIGATION MENU TOGGLE + STAGGER + SWIPE-TO-CLOSE
   const menuBtn = document.getElementById('menuBtn');
@@ -110,6 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { passive: true }
     );
 
+    // Close the menu without preventing the browser's normal link navigation.
     link.addEventListener('click', () => {
       setMenuState(false);
     });
